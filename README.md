@@ -172,6 +172,7 @@ make test-integration  # Integration tests
 
 ## 📖 Documentation
 
+- [Installation Guide](docs/INSTALLATION.md) - Complete setup guide (Docker stack, manual install, API keys, Raspberry Pi)
 - [Roadmap](docs/ROADMAP.md) - Development roadmap
 - [Specification](docs/SPEC.md) - Technical specification
 - [Git Workflow](docs/GIT_WORKFLOW.md) - Contributing guidelines
